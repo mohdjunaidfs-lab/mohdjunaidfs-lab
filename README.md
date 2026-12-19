@@ -21,7 +21,7 @@
 - Healthcare IT and OpenEMR
 - Root Cause Analysis and Troubleshooting
 
-## Currently Learning
+## Tools & Skills
 
 - Python and SQL
 - REST API Testing and Postman
