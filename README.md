@@ -31,18 +31,11 @@
 - Data Science and Machine Learning
 - Generative AI and LLM Evaluation
 
-## Project Portfolio
+## Featured Project
 
-I am currently building a practical portfolio covering:
+**[OpenEMR Patient Registration QA](https://github.com/mohdjunaidfs-lab/healthcare-qa-testing)**
 
-- Healthcare Software Testing
-- REST API Testing
-- Business Data Analysis
-- Web Automation Testing
-- Machine Learning
-- AI Chatbot Testing
-
-Project repositories and documentation will be added as they are developed.
+20 manual test cases covering registration, validation, patient search, and duplicate handling. The local run recorded 15 passes and 5 inconclusive checks. The [execution report](https://github.com/mohdjunaidfs-lab/healthcare-qa-testing/blob/main/test-results/OpenEMR-Execution-Evidence.md) includes read-only SQL checks against fictional patient records.
 
 ## Education
 
